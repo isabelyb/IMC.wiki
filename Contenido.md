@@ -1,5 +1,5 @@
 1. Introducción  
-1.1. Propósito  
+1.1. [Propósito](https://github.com/isabelyb/IMC/wiki/Prop%C3%B3sito)  
 1.2. Alcance  
 1.3. Personal involucrado  
 2.1. Funcionalidad del producto  
